@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="nz.ac.auckland.se206.controllers.HumanWitnessFlashbackController">
+   <children>
+      <ImageView fitHeight="400.0" fitWidth="600.0" pickOnBounds="true">
+         <image>
+            <Image url="@../images/humanWitness.png" />
+         </image>
+      </ImageView>
+      <TextArea fx:id="area" editable="false" layoutX="292.0" layoutY="44.0" prefHeight="200.0" prefWidth="246.0" wrapText="true" />
+      <TextField fx:id="chat" layoutX="292.0" layoutY="297.0" onAction="#handleTextSubmitted" prefHeight="26.0" prefWidth="246.0" promptText="Ask the human about what they remember" />
+      <Button fx:id="backButton" layoutX="46.0" layoutY="32.0" mnemonicParsing="false" onAction="#handleBack" text="Back" />
+    <Label fx:id="timerLabel" layoutX="98.0" layoutY="127.0" prefHeight="47.0" prefWidth="106.0" textFill="WHITE">
+         <font>
+            <Font size="32.0" />
+         </font>
+      </Label>
+      <Label layoutX="23.0" layoutY="175.0" prefHeight="210.0" prefWidth="254.0" text="“We hit the ground within 15 minutes of the quake. The AI’s call meant we reached trapped survivors before the aftershock caved the building in completely.” “Dozens are alive today because Sentinel sent us here first. But…I kept hearing radio chatter from the south. Dunedin’s coast was being swallowed by a wave. No rescue teams made it there in time.”" textFill="WHITE" wrapText="true" /></children>
+</AnchorPane>

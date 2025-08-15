@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="472.0" prefWidth="644.0" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="nz.ac.auckland.se206.controllers.DefendantFlashbackController">
+   <children>
+      <ImageView fitHeight="515.0" fitWidth="345.0" layoutX="82.0" layoutY="-43.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../images/mapOfNz.png" />
+         </image>
+      </ImageView>
+      <Label fx:id="aucklandLabel" layoutX="148.0" layoutY="64.0" onMouseClicked="#handleAucklandClicked" prefHeight="71.0" prefWidth="234.0" text="Auckland" textFill="WHITE">
+         <font>
+            <Font size="28.0" />
+         </font>
+      </Label>
+      <Label fx:id="dunedinLabel" alignment="CENTER_RIGHT" layoutX="112.0" layoutY="300.0" onMouseClicked="#handleDunedinClicked" prefHeight="71.0" prefWidth="234.0" text="Dunedin" textFill="WHITE">
+         <font>
+            <Font size="28.0" />
+         </font>
+      </Label>
+      <Label fx:id="wellingtonLabel" alignment="CENTER_RIGHT" layoutX="270.0" layoutY="164.0" onMouseClicked="#handleWellingtonClicked" prefHeight="71.0" prefWidth="154.0" text="Wellington" textFill="WHITE">
+         <font>
+            <Font size="28.0" />
+         </font>
+      </Label>
+      <Button fx:id="backButton" layoutX="24.0" layoutY="24.0" mnemonicParsing="false" onAction="#handleBack" text="Back" />
+      <TextArea fx:id="area" editable="false" layoutX="437.0" layoutY="100.0" prefHeight="200.0" prefWidth="200.0" wrapText="true" />
+      <TextField fx:id="chat" layoutX="437.0" layoutY="388.0" onAction="#handleTextSubmitted" prefHeight="26.0" prefWidth="200.0" promptText="Ask the defendant something" />
+    <Label fx:id="timerLabel" layoutX="18.0" layoutY="111.0" text="120">
+         <font>
+            <Font size="32.0" />
+         </font>
+      </Label></children>
+</AnchorPane>

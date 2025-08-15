@@ -1,0 +1,37 @@
+Contextual questions 
+- what are the success criteria for this project
+- What does your company value
+
+
+Analytical
+- how would this project ideally lead to success for the company
+- what medium would you want this solution to be
+
+Descriptive
+- 
+
+Judgemental
+- 
+
+
+Client meeting notes
+- The client would prefer a debrief of the answer and why, no score needed
+- After the 10 second window for the decision to be made, if no answer is provided then game
+- no specific ethical questions needs to be included. 
+- we want the ai to be presented how we feel makes the most sense. think about how ai will be presented in the future
+- for the flashbacks, it should be interactive, incorporate the llm, and provide some context for the user. it should be engaging for the user and not make them a passive viewer of the flashback
+- the clients are academics and a lot of what they are doing was theoretical. society is not considering the implications of using ai. they think the best way for people to appreciate the ethical dilemmas of ai is to put them into scenarios to interact with and interpret what the ai is doing, and having to explicitly make a decision about the ethics of ai and whether the decision the ai made is ethical
+- this is not a game, it is a simulation, however gamify it enough for it to keep the user engaged. this should be realistic  while being futuristic
+- we decide what constitutes ethical for an AI. do some research on it
+- the two witnesses may or may not have the same recount of things, this will make the simulation more complex and the decision harder to make.
+- we want the 2 minute timer to be shown through the whole round. the 10 second timer should also be shown when the user decides to make the decision. When the user decides to make their decision they should only get 10 seconds to make the decision. 
+- for alpha we do not want the user to defend their decision, for beta this will change
+- the flashback should not stop the 2 minute timer
+- this would be used in workshops and seminars to help students
+- user growing in their understanding of the ai dilemma. the project is successful if the player has developed their skills of dealing with these problems. opening the user's eyes to new problems and letting them see the importance of the ethics of ai. especially showing them possible different perspectives of a problem.
+- client research includes the 3 laws of Isaac. 
+- make the defendant admit accountability
+- the timer should start as soon as the app starts
+- we are testing the player on how they should question the ai, not the ai on its ethics
+- interactable means not just clicking on a person and opening a chatbox
+- 

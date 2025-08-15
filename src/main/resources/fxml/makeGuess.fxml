@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="nz.ac.auckland.se206.controllers.GuessController">
+   <children>
+      <Label layoutX="160.0" prefHeight="82.0" prefWidth="279.0" text="Make Your Decision">
+         <font>
+            <Font size="25.0" />
+         </font>
+      </Label>
+      <Label fx:id="isEthicalLabel" layoutX="55.0" layoutY="245.0" onMouseClicked="#handleIsEthical" prefHeight="90.0" prefWidth="124.0" text="The Artificial Intelligance's decision making was ethical" wrapText="true" />
+      <Label fx:id="notEthicalLabel" layoutX="439.0" layoutY="245.0" onMouseClicked="#handleIsNotEthical" prefHeight="90.0" prefWidth="124.0" text="The Artificial Intelligance's decision making was NOT ethical" wrapText="true" />
+      <Label fx:id="finalCountdownLabel" layoutX="272.0" layoutY="115.0" text="10">
+         <font>
+            <Font size="46.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>
